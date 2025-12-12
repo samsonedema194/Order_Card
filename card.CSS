@@ -1,0 +1,21 @@
+/* General page styling */
+body{
+    margin: 0;
+    font-family: sans-serif;
+    background: #e0e8ff url(images/pattern-background-desktop.svg) no-repeat; 
+
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main Card */
+.card{
+    width: 420px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+}
